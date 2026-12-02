@@ -3,11 +3,19 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "JPAIS Automation Suite"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
     orcid: "https://orcid.org/0000-0003-0037-497X"
-    affiliation: "Indonesian Judicial College (IJC)"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 abstract: "Google Apps Script automation engine of the Judicial Policy AI Suite (JPAIS): Google Workspace automation, knowledge package generation, document workflow and publication support."
 repository-code: "https://github.com/bsdkijc-dev/jpais-automation-suite"
 license: MIT
 keywords: [Indonesia, judiciary, Google Apps Script, workflow automation, JPAIS]
+doi: "10.5281/zenodo.24419989"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24419989"
+    description: "Zenodo archive"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/jpais-automation-suite"
+    description: "GitHub repository"
